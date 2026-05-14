@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Database files
+# Ignoramos test.db porque está definido en app/database.py
+*.db
+*.sqlite3
+test.db
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+nosetests.xml
+coverage.xml
+htmlcov/
+.hypothesist/
